@@ -15,6 +15,7 @@ I am learning web development by building real, working projects — not just wa
 
 ## 🚀 Featured Projects
 
+- 🌐 **[My Portfolio](https://faizmuhammad.netlify.app/)** — my personal portfolio website with my skills, projects and contact details
 - 🎓 **[STC Developers](https://stctaskflow.weblitex.com)** — a live student portal with **304 assignments**, a learning roadmap and study notes
 - 📝 **[STC Blog](https://blogs.stc.edu.pk/)** — a student-powered educational blogging platform
 - 🎨 **[FM_Templates](https://fm-templates.netlify.app/)** — a website templates library with **171 templates** to preview and download
